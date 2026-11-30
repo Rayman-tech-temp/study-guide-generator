@@ -1,0 +1,7 @@
+# manual gitignore file
+venv/
+env/
+.venv/
+.env/
+*.pyc
+__py__cache__/
